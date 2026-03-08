@@ -71,11 +71,11 @@ export function Projects() {
                                 <div className="absolute bottom-0 left-0 w-full h-2/3 bg-gradient-to-t from-white/50 dark:from-black to-transparent z-10" />
 
                                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white/40 dark:bg-black/40 backdrop-blur-sm z-20">
-                                    <a href={project.github} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-black/5 hover:bg-black/10 dark:bg-white/10 dark:hover:bg-white/20 border border-black/20 dark:border-white/20 rounded-full text-foreground dark:text-white transition-all transform hover:scale-105">
+                                    <a href={project.github} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-black/5 hover:bg-black/10 dark:bg-white/10 dark:hover:bg-white/20 border border-black/20 dark:border-white/20 rounded-full text-foreground dark:text-white transition-all transform hover:scale-105 btn-hover-effect">
                                         <Github className="w-4 h-4" />
                                         <span className="text-sm font-medium">Code</span>
                                     </a>
-                                    <a href={project.live} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-primary-glow/20 hover:bg-primary-glow/40 border border-primary-glow/50 rounded-full text-primary-glow dark:text-white transition-all transform hover:scale-105 shadow-[0_0_15px_rgba(14,165,233,0.3)]">
+                                    <a href={project.live} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-primary-glow/20 hover:bg-primary-glow/40 border border-primary-glow/50 rounded-full text-primary-glow dark:text-white transition-all transform hover:scale-105 shadow-[0_0_15px_rgba(14,165,233,0.3)] btn-hover-effect">
                                         <Play className="w-4 h-4" />
                                         <span className="text-sm font-medium">View</span>
                                     </a>

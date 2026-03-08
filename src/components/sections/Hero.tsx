@@ -31,7 +31,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-5xl md:text-7xl lg:text-8xl font-bold heading-font tracking-tight mb-8"
         >
-          Hi, I'm <span className="text-white">Sudarshan Ghodke</span><br />
+          Hi, I'm <span className="text-foreground dark:text-white">Sudarshan Ghodke</span><br />
           <span className="text-gradient block mt-2 text-4xl md:text-5xl lg:text-6xl max-w-4xl mx-auto leading-tight">
             Building intelligent solutions & modern digital experiences that push the boundaries of technology.
           </span>
@@ -54,7 +54,7 @@ export function Hero() {
         >
           <a
             href="#projects"
-            className="w-full sm:w-auto group relative px-8 py-4 bg-white text-black font-semibold rounded-full overflow-hidden transition-all hover:scale-105 shadow-[0_0_20px_rgba(255,255,255,0.2)]"
+            className="w-full sm:w-auto group relative px-8 py-4 bg-white text-black font-semibold rounded-full overflow-hidden transition-all hover:scale-105 shadow-[0_0_20px_rgba(255,255,255,0.2)] btn-hover-effect"
           >
             <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-primary-glow/20 to-purple-glow/20 opacity-0 group-hover:opacity-100 transition-opacity" />
             <span className="relative flex items-center justify-center gap-2">
@@ -65,7 +65,7 @@ export function Hero() {
 
           <a
             href="#contact"
-            className="w-full sm:w-auto px-8 py-4 rounded-full font-semibold border border-white/20 hover:bg-white/5 transition-colors focus:ring-2 focus:ring-white/50 text-center"
+            className="w-full sm:w-auto px-8 py-4 rounded-full font-semibold border border-white/20 hover:bg-white/5 transition-colors focus:ring-2 focus:ring-white/50 text-center btn-hover-effect"
           >
             Hire Me
           </a>
@@ -74,7 +74,7 @@ export function Hero() {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto group flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold border border-primary-glow/50 text-white bg-primary-glow/10 hover:bg-primary-glow/20 transition-all shadow-[0_0_15px_rgba(14,165,233,0.2)] hover:shadow-[0_0_25px_rgba(14,165,233,0.4)]"
+            className="w-full sm:w-auto group flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold border border-primary-glow/50 text-white bg-primary-glow/10 hover:bg-primary-glow/20 transition-all shadow-[0_0_15px_rgba(14,165,233,0.2)] hover:shadow-[0_0_25px_rgba(14,165,233,0.4)] btn-hover-effect"
           >
             <Download className="w-5 h-5 group-hover:-translate-y-1 transition-transform" />
             Download Resume

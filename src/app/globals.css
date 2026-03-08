@@ -1,5 +1,100 @@
 @import "tailwindcss";
 
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  /* Deep charcoal for high contrast */
+  --primary-glow: #0ea5e9;
+  --purple-glow: #8b5cf6;
+  --space-black: #f8fafc;
+  --space-dark: #f1f5f9;
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(15, 23, 42, 0.15);
+  --glass-shadow: rgba(0, 0, 0, 0.08);
+  --input-bg: rgba(15, 23, 42, 0.03);
+  --input-focus-bg: rgba(15, 23, 42, 0.05);
+}
+
+.dark {
+  --background: #030308;
+  --foreground: #f1f5f9;
+  --primary-glow: #0ea5e9;
+  --purple-glow: #8b5cf6;
+  --space-black: #050510;
+  --space-dark: #0a0a1a;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-shadow: rgba(0, 0, 0, 0.4);
+  --input-bg: rgba(255, 255, 255, 0.05);
+  --input-focus-bg: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 32px 0 var(--glass-shadow);
+  }
+
+  .input-field {
+    background: var(--input-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    color: var(--foreground);
+    transition: all 0.2s ease-in-out;
+  }
+
+  .input-field:focus {
+    @apply outline-none ring-2 ring-primary-glow/60 border-primary-glow;
+    background: var(--input-focus-bg);
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.15);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(14, 165, 233, 0.5);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-violet-500;
+  }
+
+  .heading-font {
+    font-family: var(--font-heading), sans-serif;
+  }
+
+  .animate-antigravity {
+    animation: var(--animate-antigravity);
+    will-change: transform, filter;
+  }
+
+  .animate-antigravity:hover {
+    animation-play-state: paused;
+  }
+
+  .btn-hover-effect {
+    @apply transition-all duration-300;
+  }
+}
+
+.light .btn-hover-effect:hover,
+[data-theme='light'] .btn-hover-effect:hover {
+  background: linear-gradient(135deg, #06b6d4, #3b82f6) !important;
+  transform: translateY(-3px);
+  color: #ffffff !important;
+  box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.4), 0 8px 10px -6px rgba(59, 130, 246, 0.4);
+  border-color: transparent !important;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -47,66 +142,17 @@
     0%,
     100% {
       transform: translateY(0) rotate(0deg);
+      filter: drop-shadow(0 10px 15px var(--glass-shadow));
     }
 
     33% {
-      transform: translateY(-10px) rotate(1.5deg);
+      transform: translateY(-15px) rotate(1.5deg);
+      filter: drop-shadow(0 25px 25px var(--glass-shadow));
     }
 
     66% {
       transform: translateY(5px) rotate(-1.5deg);
+      filter: drop-shadow(0 5px 10px var(--glass-shadow));
     }
-  }
-}
-
-:root {
-  --background: #fdfdfd;
-  --foreground: #1e293b;
-  --primary-glow: #0ea5e9;
-  --purple-glow: #8b5cf6;
-  --space-black: #e2e8f0;
-  --space-dark: #f1f5f9;
-}
-
-.dark {
-  --background: #030308;
-  --foreground: #e2e8f0;
-  --primary-glow: #0ea5e9;
-  --purple-glow: #8b5cf6;
-  --space-black: #050510;
-  --space-dark: #0a0a1a;
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), sans-serif;
-  overflow-x: hidden;
-}
-
-@layer utilities {
-  .glass-panel {
-    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_8px_32px_0_#0000005e];
-  }
-
-  .text-glow {
-    text-shadow: 0 0 20px rgba(14, 165, 233, 0.5);
-  }
-
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-violet-500;
-  }
-
-  .heading-font {
-    font-family: var(--font-heading), sans-serif;
-  }
-
-  .animate-antigravity {
-    animation: var(--animate-antigravity);
-    will-change: transform;
-  }
-
-  .animate-antigravity:hover {
-    animation-play-state: paused;
   }
 }

@@ -157,7 +157,7 @@ export function Contact() {
                                     placeholder="Your Name"
                                     {...register("name")}
                                     disabled={isSubmitting}
-                                    className="w-full bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 rounded-xl px-4 py-3 text-foreground dark:text-white placeholder:text-foreground/30 dark:placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-primary-glow/60 focus:bg-black/10 dark:focus:bg-white/10 transition-all disabled:opacity-50 shadow-[0_0_0_rgba(14,165,233,0)] focus:shadow-[0_0_15px_rgba(14,165,233,0.15)]"
+                                    className="w-full input-field placeholder:text-foreground/30 dark:placeholder:text-white/30 disabled:opacity-50"
                                 />
                                 {errors.name && <p className="text-red-500 dark:text-red-400 text-sm ml-1">{errors.name.message}</p>}
                             </div>
@@ -168,7 +168,7 @@ export function Contact() {
                                     placeholder="your.email@example.com"
                                     {...register("email")}
                                     disabled={isSubmitting}
-                                    className="w-full bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 rounded-xl px-4 py-3 text-foreground dark:text-white placeholder:text-foreground/30 dark:placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-primary-glow/60 focus:bg-black/10 dark:focus:bg-white/10 transition-all disabled:opacity-50 shadow-[0_0_0_rgba(14,165,233,0)] focus:shadow-[0_0_15px_rgba(14,165,233,0.15)]"
+                                    className="w-full input-field placeholder:text-foreground/30 dark:placeholder:text-white/30 disabled:opacity-50"
                                 />
                                 {errors.email && <p className="text-red-500 dark:text-red-400 text-sm ml-1">{errors.email.message}</p>}
                             </div>
@@ -181,7 +181,7 @@ export function Contact() {
                                 placeholder="How can I help you?"
                                 {...register("message")}
                                 disabled={isSubmitting}
-                                className="w-full bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 rounded-xl px-4 py-3 text-foreground dark:text-white placeholder:text-foreground/30 dark:placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-primary-glow/60 focus:bg-black/10 dark:focus:bg-white/10 transition-all resize-none disabled:opacity-50 shadow-[0_0_0_rgba(14,165,233,0)] focus:shadow-[0_0_15px_rgba(14,165,233,0.15)]"
+                                className="w-full input-field placeholder:text-foreground/30 dark:placeholder:text-white/30 resize-none disabled:opacity-50"
                             />
                             {errors.message && <p className="text-red-500 dark:text-red-400 text-sm ml-1">{errors.message.message}</p>}
                         </div>
@@ -189,7 +189,7 @@ export function Contact() {
                         <button
                             type="submit"
                             disabled={isSubmitting}
-                            className="mt-4 group relative w-full sm:w-auto self-start px-8 py-4 bg-primary-glow/10 text-primary-glow dark:text-white font-medium rounded-xl flex items-center justify-center gap-3 border border-primary-glow/50 hover:bg-primary-glow/20 hover:scale-[1.02] transition-all shadow-[0_0_20px_rgba(14,165,233,0.2)] hover:shadow-[0_0_30px_rgba(14,165,233,0.4)] overflow-hidden disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100"
+                            className="mt-4 group relative w-full sm:w-auto self-start px-8 py-4 bg-primary-glow/10 text-primary-glow dark:text-white font-medium rounded-xl flex items-center justify-center gap-3 border border-primary-glow/50 hover:bg-primary-glow/20 hover:scale-[1.02] transition-all shadow-[0_0_20px_rgba(14,165,233,0.2)] hover:shadow-[0_0_30px_rgba(14,165,233,0.4)] overflow-hidden disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:scale-100 btn-hover-effect"
                         >
                             <span className="relative z-10 flex items-center gap-2">
                                 {isSubmitting ? (
