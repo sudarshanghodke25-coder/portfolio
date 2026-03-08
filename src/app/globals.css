@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-purple-glow: var(--purple-glow);
+  --color-space-black: var(--space-black);
+  --color-space-dark: var(--space-dark);
+
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-space-grotesk);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-delayed: float 6s ease-in-out 3s infinite;
+  --animate-pulse-glow: pulse-glow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-antigravity: antigravity 8s ease-in-out infinite;
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes pulse-glow {
+
+    0%,
+    100% {
+      opacity: 1;
+      filter: drop-shadow(0 0 15px var(--color-primary-glow));
+    }
+
+    50% {
+      opacity: 0.5;
+      filter: drop-shadow(0 0 5px var(--color-primary-glow));
+    }
+  }
+
+  @keyframes antigravity {
+
+    0%,
+    100% {
+      transform: translateY(0) rotate(0deg);
+    }
+
+    33% {
+      transform: translateY(-10px) rotate(1.5deg);
+    }
+
+    66% {
+      transform: translateY(5px) rotate(-1.5deg);
+    }
+  }
+}
+
+:root {
+  --background: #fdfdfd;
+  --foreground: #1e293b;
+  --primary-glow: #0ea5e9;
+  --purple-glow: #8b5cf6;
+  --space-black: #e2e8f0;
+  --space-dark: #f1f5f9;
+}
+
+.dark {
+  --background: #030308;
+  --foreground: #e2e8f0;
+  --primary-glow: #0ea5e9;
+  --purple-glow: #8b5cf6;
+  --space-black: #050510;
+  --space-dark: #0a0a1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_8px_32px_0_#0000005e];
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(14, 165, 233, 0.5);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-sky-400 to-violet-500;
+  }
+
+  .heading-font {
+    font-family: var(--font-heading), sans-serif;
+  }
+
+  .animate-antigravity {
+    animation: var(--animate-antigravity);
+    will-change: transform;
+  }
+
+  .animate-antigravity:hover {
+    animation-play-state: paused;
+  }
+}
