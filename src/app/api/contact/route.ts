@@ -59,7 +59,7 @@ export async function POST(req: Request) {
     } catch (error) {
         if (error instanceof z.ZodError) {
             return NextResponse.json(
-                { success: false, message: "Invalid form data.", errors: (error as any).errors },
+                { success: false, message: "Invalid form data.", errors: error.issues },
                 { status: 400 }
             );
         }

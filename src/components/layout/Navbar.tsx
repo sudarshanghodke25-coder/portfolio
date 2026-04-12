@@ -21,7 +21,7 @@ export function Navbar() {
     const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
-        setMounted(true);
+        queueMicrotask(() => setMounted(true));
         const handleScroll = () => {
             setScrolled(window.scrollY > 50);
         };

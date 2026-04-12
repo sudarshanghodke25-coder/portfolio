@@ -31,7 +31,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-5xl md:text-7xl lg:text-8xl font-bold heading-font tracking-tight mb-8"
         >
-          Hi, I'm <span className="text-foreground dark:text-white">Sudarshan Ghodke</span><br />
+          Hi, I&apos;m <span className="text-foreground dark:text-white">Sudarshan Ghodke</span><br />
           <span className="text-gradient block mt-2 text-4xl md:text-5xl lg:text-6xl max-w-4xl mx-auto leading-tight">
             Building intelligent solutions & modern digital experiences that push the boundaries of technology.
           </span>
@@ -43,7 +43,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg md:text-xl text-foreground/70 max-w-3xl mx-auto mb-12 leading-relaxed"
         >
-          Hi, I'm Sudarshan Ghodke, a passionate software developer who enjoys building modern applications and exploring innovative technologies. I have a strong interest in programming, system design, and creating efficient solutions to real-world problems.
+          Hi, I&apos;m Sudarshan Ghodke, a passionate software developer who enjoys building modern applications and exploring innovative technologies. I have a strong interest in programming, system design, and creating efficient solutions to real-world problems.
         </motion.p>
 
         <motion.div

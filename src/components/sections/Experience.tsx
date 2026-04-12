@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Briefcase, GraduationCap, Library } from "lucide-react";
+import { Briefcase, GraduationCap } from "lucide-react";
 
 const EXPERIENCES = [
     {

@@ -61,7 +61,7 @@ export function Contact() {
                 duration: 5000,
             });
             reset(); // Clear form fields
-        } catch (error: any) {
+        } catch {
             toast.error("Transmission failed", {
                 description: "Please try again.",
                 duration: 8000, // Keep error visible longer for reading
@@ -83,7 +83,7 @@ export function Contact() {
                     className="lg:w-1/3 flex flex-col"
                 >
                     <h2 className="text-4xl md:text-5xl font-bold heading-font mb-6 drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]">
-                        Let's Connect
+                        Let&apos;s Connect
                     </h2>
                     <div className="w-24 h-1 bg-gradient-to-r from-purple-glow to-primary-glow rounded-full shadow-[0_0_10px_rgba(139,92,246,0.5)] mb-8" />
 

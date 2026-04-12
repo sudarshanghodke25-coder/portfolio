@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { FloatingCard } from "@/components/ui/FloatingCard";
-import { ExternalLink, Github, Code, Play } from "lucide-react";
+import { Github, Code, Play } from "lucide-react";
 
 const PROJECTS = [
     {
